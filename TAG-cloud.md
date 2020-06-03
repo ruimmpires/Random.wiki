@@ -6,3 +6,4 @@ The python script pdf_tag2cloud.py aims at collecting the tags for pdf files and
 
 Usage: pdf_tag2cloud.py <path>
 
+![https://github.com/ruimmpires/Random/blob/master/5G%20-%20Wikipedia_extract3.png](https://github.com/ruimmpires/Random/blob/master/5G%20-%20Wikipedia_extract3.png)
