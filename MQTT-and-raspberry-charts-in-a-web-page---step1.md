@@ -9,6 +9,11 @@ I tried to find a way to collect MQTT is some simple database but all solutions 
 # Architecture
 
 
+# Results
+http://g0mesp1res.dynip.sapo.pt/raspberry_stats.html
+(not updated since 8/09/2020)
+Screenshot below.
+
 # Problems
 * crontab fails. I tried several solutions, mostly related to the PATH but none worked. The issue is related to the python app "orca" used to create the charts as a picture.
 
