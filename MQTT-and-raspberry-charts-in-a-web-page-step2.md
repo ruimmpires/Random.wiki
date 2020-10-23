@@ -37,7 +37,7 @@ The raspberry is running in the crontab every 15 min a script:
 3. trims the output
 4. turns on the fan if temp > 55ºC
 5. exports to a csv file <date>,<temp>
-
+`2020/09/07-15:43:08,43`
 
 # 2 Use https://jscharting.com/ to display my CSVs
 * https://github.com/ruimmpires/Random/blob/master/mqtt_raspberry_stats.html
@@ -48,4 +48,8 @@ The webpage runs three scripts:\
 These scripts:\
 1. download the csv (yes, this was not needed as the files are local, but it works fine)
 2. transform the csv in a series
-3. 
+3. render the series in charts
+
+Here is the result:
+
+http://g0mesp1res.dynip.sapo.pt/mqtt_raspberry_stats.html
