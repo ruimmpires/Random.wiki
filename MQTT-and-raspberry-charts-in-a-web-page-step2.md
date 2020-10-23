@@ -24,9 +24,7 @@ Example:
 `2020/10/23-19:45:16,13,91,38.3`
 
 # 2 Use https://jscharting.com/ to display my CSVs
-The webpage runs three scripts:
-`<script src="https://code.jscharting.com/2.9.0/jscharting.js"></script>`
-
-`<script src="js/rasp.js"></script>`
-
-`<script src="js/mqtt.js"></script>`
+The webpage runs three scripts:\
+`<script src="https://code.jscharting.com/2.9.0/jscharting.js"></script>`\
+`<script src="js/rasp.js"></script>`\
+`<script src="js/mqtt.js"></script>`\
