@@ -53,3 +53,5 @@ These scripts:\
 Here is the result:
 
 http://g0mesp1res.dynip.sapo.pt/mqtt_raspberry_stats.html
+
+Detailed analysis at https://github.com/ruimmpires/Random/blob/master/mqtt_raspberry_stats.pdf
