@@ -20,3 +20,10 @@ in mySQL:
   `DELETE FROM sensor`  
   `WHERE date < CURRENT_TIMESTAMP - INTERVAL 5 DAY;`  
 * portanto, deverei ter cerca de 60/5 * 24 *5 = 1440 linhas na base de dados até um máximo de 1728
+
+## Check data with:
+mysql -u root -p
+MariaDB [(none)]> use mqtt
+
+MariaDB [mqtt]> select * from sensor;
+
